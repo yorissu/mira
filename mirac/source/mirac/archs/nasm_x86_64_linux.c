@@ -3,7 +3,7 @@
  * @file nasm_x86_64_linux.c
  * 
  * @copyright This file is part of the "mira" project and is distributed under
- * "mira gplv1" license.
+ * "MIT" license.
  * 
  * @author yorissu
  * 

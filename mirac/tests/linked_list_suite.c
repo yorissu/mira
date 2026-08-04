@@ -3,7 +3,7 @@
  * @file string_view_suite.c
  * 
  * @copyright This file is part of the "mira" project and is distributed under
- * "mira gplv1" license.
+ * "MIT" license.
  * 
  * @author yorissu
  * 
