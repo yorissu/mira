@@ -1,0 +1,30 @@
+
+#ifndef __main_mira__
+#define __main_mira__
+
+#include "std/posix.mira"
+#include "std/io.mira"
+
+sec .text fun factorial req u64 ret u64 {
+	if [ dup 0 <= ] {
+		drop 0
+	}
+	else {
+		1 swap loop [ dup 0 > ] {
+			swap over * swap --
+		} drop
+	}
+}
+
+sec .text fun _start {
+	0 loop [ dup 10 < ] {
+		dup as u64 call factorial
+		stdout call fputu
+		10 stdout call fputc
+		++
+	} drop
+
+	0 call exit
+}
+
+#endif

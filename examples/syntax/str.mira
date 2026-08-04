@@ -1,0 +1,2 @@
+
+sec .data str str1 "hello, world!\n\0"

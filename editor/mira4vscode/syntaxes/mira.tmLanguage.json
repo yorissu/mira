@@ -1,0 +1,119 @@
+
+{
+	"$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+	"name": "mira",
+	"patterns": [
+		{
+			"include": "#comments"
+		},
+		{
+			"include": "#keywords-g"
+		},
+		{
+			"include": "#keywords-l"
+		},
+		{
+			"include": "#types"
+		},
+		{
+			"include": "#numerics"
+		},
+		{
+			"include": "#strings"
+		},
+		{
+			"include": "#defines"
+		}
+	],
+	"repository": {
+		"comments": {
+			"patterns": [
+				{
+					"name": "comment.line.semicolon.mira",
+					"match": ";.*"
+				},
+				{
+					"name": "comment.line.double-slash.mira",
+					"match": "//.*"
+				}
+			  ]
+		},
+		"keywords-g": {
+			"patterns": [
+				{
+					"name": "entity.name.tag",
+					"match": "\\b(sec|str|mem|fun|req|ret|asm|call|as|drop|dup|over|rot|swap|ld08|ld16|ld32|ld64|st08|st16|st32|st64|sys1|sys2|sys3|sys4|sys5|sys6|true|false)\\b"
+				}
+			]
+		},
+		"keywords-l": {
+			"patterns": [
+				{
+					"name": "keyword.control.mira",
+					"match": "\\b(if|else|loop)\\b"
+				}
+			]
+		},
+		"types": {
+			"patterns": [
+				{
+					"name": "entity.name.type.mira",
+					"match": "\\b(i08|i16|i32|i64|u08|u16|u32|u64|f32|f64|ptr)\\b"
+				}
+			]
+		},
+		"numerics": {
+			"patterns": [
+				{
+					"name": "constant.numeric.integer.hex.mira",
+					"match": "\\b0x[0-9A-Fa-f]+\\b"
+				},
+				{
+					"name": "constant.numeric.integer.binary.mira",
+					"match": "\\b0b[01]+\\b"
+				},
+				{
+					"name": "constant.numeric.integer.octal.mira",
+					"match": "\\b0o[0-7]+\\b"
+				},
+				{
+					"name": "constant.numeric.integer.decimal.mira",
+					"match": "\\b[0-9]+\\b"
+				},
+				{
+					"name": "constant.numeric.float.mira",
+					"match": "\\b[0-9]+\\.[0-9]+\\b"
+				}
+			]
+		},
+		"strings": {
+			"patterns": [
+				{
+					"name": "string.quoted.double.mira",
+					"begin": "\"",
+					"end": "\"",
+					"patterns": [
+						{
+							"name": "constant.character.escape.mira",
+							"match": "\\\\."
+						}
+					]
+				}
+			]
+		},
+		"defines": {
+			"patterns": [
+				{
+					"name": "meta.preprocessor.mira",
+					"match": "#\\w+",
+					"captures": {
+						"0": {
+							"name": "keyword.preprocessor.mira"
+						}
+					}
+				}
+			]
+		}
+	},
+	"scopeName": "source.mira"
+}

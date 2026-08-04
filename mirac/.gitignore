@@ -1,0 +1,7 @@
+
+bin
+build
+
+.vscode/*
+!.vscode/*.code-snippets
+!.vscode/settings.json

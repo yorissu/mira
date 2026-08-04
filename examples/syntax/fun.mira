@@ -1,0 +1,16 @@
+
+sec .text fun func9 {
+	; ...
+}
+
+sec .text fun func10 req i64 {
+	; ...
+}
+
+sec .text fun func11 ret i64 {
+	; ...
+}
+
+sec .text fun func12 req i64 ret i64 {
+	; ...
+}

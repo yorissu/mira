@@ -1,0 +1,39 @@
+
+{
+	"file-banner": {
+		"prefix": "file-banner",
+		"description": "file banner snippet",
+		"body": [
+			"",
+			"/**",
+			" * @file $TM_FILENAME",
+			" * ",
+			" * @copyright This file is part of the \"mira\" project and is distributed under",
+			" * \"mira gplv1\" license.",
+			" * ",
+			" * @author $author_name",
+			" * ",
+			" * @date $CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE",
+			" */",
+			""
+		]
+	},
+	"file-banner-yorissu": {
+		"prefix": "file-banner-yorissu",
+		"description": "file banner snippet",
+		"body": [
+			"",
+			"/**",
+			" * @file $TM_FILENAME",
+			" * ",
+			" * @copyright This file is part of the \"mira\" project and is distributed under",
+			" * \"mira gplv1\" license.",
+			" * ",
+			" * @author yorissu",
+			" * ",
+			" * @date $CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE",
+			" */",
+			""
+		]
+	}
+}
